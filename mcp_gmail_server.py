@@ -766,4 +766,5 @@ def follow_up_template(customer_name: str, previous_issue: str, days_since_resol
 if __name__ == "__main__":
     import uvicorn
     port = int(os.getenv('PORT', 8001))
-    uvicorn.run(mcp_gmail, host="0.0.0.0", port=port)
+    app = mcp_gmail.streamable_http_app()
+    uvicorn.run(app, host="0.0.0.0", port=port)

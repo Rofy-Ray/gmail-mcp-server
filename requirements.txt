@@ -1,0 +1,11 @@
+mcp
+fastapi
+uvicorn
+httpx
+pydantic
+google-auth
+google-auth-oauthlib
+google-api-python-client
+html2text
+python-multipart
+python-dotenv
